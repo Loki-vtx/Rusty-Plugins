@@ -1,6 +1,6 @@
 export default {
-  description: "copy bios.",
-  version: "1.0.1",
-  author: "Dr.doom <123456789012345678> (https://github.com/you \"GitHub\")",
-  permissions: ["gateway"],
+  description: "Adds a Bio tab on user profiles with a one-tap Copy Bio button",
+  version: "1.0.2",
+  author: "Dr.doom <918437723755384832>",
+  permissions: ["discord", "discord-read" as Phoenix.Permission],
 } satisfies Phoenix.Manifest;
